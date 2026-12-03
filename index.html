@@ -1184,10 +1184,12 @@
         title: "My Resume",
         html: `
           <div class="eyebrow">A snapshot of my background</div>
-          <h2>My résumé, at a glance ♡</h2>
-          <p>Explore my experience, skills and tools in one place.</p>
-          <a class="action-link" href="resume.html" target="_blank" rel="noopener">View my résumé ↗</a>
-          <a class="action-link" href="resume.html" download="Gemel-Ann-Macaraeg-Resume.html">Download résumé ↧</a>
+          <h2>My résumé ♡</h2>
+          <p>View my experience, skills and tools right here.</p>
+          <div style="width:100%;height:min(68vh,720px);min-height:460px;border:1px solid #efd8e2;border-radius:16px;overflow:hidden;background:#fff8fb;">
+            <iframe src="resume.html" title="Gemel Ann Macaraeg résumé" style="display:block;width:100%;height:100%;border:0;background:#fff8fb;"></iframe>
+          </div>
+          <p style="margin-top:14px"><a class="action-link" href="resume.html" target="_blank" rel="noopener">Open résumé in a new tab ↗</a> <a class="action-link" href="resume.html" target="_blank" rel="noopener" onclick="setTimeout(()=>window.open('resume.html','_blank'),0)">Print or save as PDF ↧</a></p>
         `
       },
 
