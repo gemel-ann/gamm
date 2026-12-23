@@ -118,6 +118,29 @@ footer.wrap{text-align:center}
 @media(prefers-reduced-motion:reduce){.cert{animation:none}}
 button.cert{border:0;background:none;padding:0;font:inherit;font-size:13px;color:var(--accent);cursor:pointer}
 #certbox{width:min(640px,calc(100% - 28px));padding:52px 12px 12px}#certbox img{width:100%}
+
+/* Work samples gallery */
+.samples-section .samples-intro{max-width:610px;margin:0 auto 28px;text-align:center;color:var(--muted)}
+.sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.sample-card{overflow:hidden;background:#fff;border:1px solid #d7eeee;border-radius:22px;box-shadow:0 12px 28px #0d3f4418;transition:transform .2s ease,box-shadow .2s ease}
+.sample-card:hover{transform:translateY(-4px);box-shadow:0 18px 34px #0d3f4428}
+.sample-preview{min-height:190px;padding:17px 18px;background:#effafa;color:#153b3e;border-bottom:1px solid #d7eeee;font-size:12px}
+.preview-top{display:flex;justify-content:space-between;align-items:center;font-size:10px;font-weight:800;letter-spacing:.12em;color:#39777b;margin-bottom:17px}
+.preview-dot{letter-spacing:.18em;color:#8bcfd1}
+.calendar-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.calendar-head b{font:500 18px Fraunces,serif}.calendar-head span{color:#628184}
+.calendar-days,.calendar-events{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;text-align:center}
+.calendar-days span{font-size:9px;font-weight:800;color:#628184}
+.calendar-events span{padding:9px 3px;background:#fff;border-radius:8px;color:#658184;font-size:9px;line-height:1.8}
+.calendar-events b{color:#17494d;font-size:10px}
+.mail-row{display:flex;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid #d9ebeb}.mail-row i{font-style:normal;color:#6e9b9e;font-size:10px}.mail-row div{flex:1;min-width:0}.mail-row b,.mail-row small{display:block}.mail-row b{font-size:11px}.mail-row small{color:#69878a;font-size:10px}.mail-tag{font-style:normal;font-size:8px;font-weight:800;letter-spacing:.08em;color:#35777b;background:#d9f0ef;border-radius:20px;padding:4px 7px}.mail-tag.sent{background:#e0f2e3;color:#39734b}.inbox-foot,.research-foot,.qa-foot{padding-top:10px;color:#668589;font-size:9px}
+.research-title,.handover-title{font:500 18px Fraunces,serif;margin-bottom:8px}.mini-table{font-size:10px;margin:0 0 5px}.mini-table th,.mini-table td{padding:7px 5px;border-bottom:1px solid #d8eaea}.mini-table th{font-size:8px;color:#6b8b8d}.mini-table td:first-child{font-weight:700}
+.tracker-summary{display:flex;align-items:baseline;gap:6px;padding:4px 0 12px}.tracker-summary b{font:500 23px Fraunces,serif;color:#176268}.tracker-summary small{font-size:8px;color:#658184;margin-right:9px}.tracker-line{display:grid;grid-template-columns:1fr 1.2fr 42px;gap:6px;padding:8px 5px;border-top:1px solid #d8eaea;font-size:10px}.tracker-line b{color:#34777a;font-size:9px}.tracker-line small{text-align:right;color:#6b898b}
+.handover-item{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #d8eaea}.handover-item>i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#d8eeee;color:#24676c;font-style:normal;font-weight:800}.handover-item.complete>i{background:#dff1e2;color:#39734b}.handover-item b,.handover-item small{display:block}.handover-item b{font-size:11px}.handover-item small{font-size:10px;color:#668589}.handover-note{padding-top:9px;color:#668589;font-size:9px}
+.qa-row{display:grid;grid-template-columns:38px 1fr;gap:3px 8px;padding:8px 0;border-bottom:1px solid #d8eaea}.qa-severity{grid-row:span 2;align-self:center;border-radius:5px;text-align:center;padding:3px 2px;font-size:8px;font-weight:800}.qa-severity.high{background:#f9e4e3;color:#9a4540}.qa-severity.medium{background:#fff0d7;color:#8a641d}.qa-severity.low{background:#e0f1e4;color:#3c7048}.qa-row b{font-size:11px}.qa-row small{font-size:10px;color:#668589}
+.content-week{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:8px}.content-week span{text-align:center;padding:6px;background:#d9f0ef;border-radius:7px;font-size:9px;font-weight:800}.content-post{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:7px 3px;border-bottom:1px solid #d8eaea}.content-post b{font-size:11px}.content-post small{font-size:10px;color:#668589}.content-post em{grid-column:2;grid-row:1/3;align-self:center;font-size:8px;font-style:normal;font-weight:800;color:#39777b;background:#d9f0ef;border-radius:20px;padding:4px 7px}.content-post em.scheduled{background:#e0f2e3;color:#39734b}
+.sample-copy{padding:18px 19px 20px}.sample-type{font-size:9px;font-weight:800;letter-spacing:.13em;color:#43858a}.sample-copy h3{font:500 19px/1.25 Fraunces,serif;margin:7px 0 8px;color:#123d40}.sample-copy p{font-size:13px;color:#557477;line-height:1.55;margin-bottom:10px}.sample-copy ul{margin:0;padding-left:17px;color:#315f63;font-size:11px;line-height:1.8}.samples-disclaimer{margin:22px auto 0;text-align:center;max-width:620px;color:var(--muted);font-size:11px}
+@media(max-width:650px){.sample-grid{grid-template-columns:1fr}.sample-preview{min-height:180px}.sample-card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.sample-card{transition:none}}
 </style>
 </head>
 <body>
@@ -148,17 +171,80 @@ button.cert{border:0;background:none;padding:0;font:inherit;font-size:13px;color
 </div>
 </section>
 
-<section id="samples"><h2>Samples</h2>
-<p class="muted">Recreated with fictional details.</p>
-<div class="float"><h3>Speaker tracker <small>3 speakers</small></h3><div class="people">
-<div class="person"><div class="who"><i>AR</i>A. Reyes</div><span class="pill ok">Confirmed</span><div>Send joining link</div><div class="muted">Due 25 Feb</div></div>
-<div class="person"><div class="who"><i>JC</i>J. Cole</div><span class="pill hold">Awaiting reply</span><div>Offer two time slots</div><div class="muted">Due 24 Feb</div></div>
-<div class="person"><div class="who"><i>MS</i>M. Shah</div><span class="pill ask">Needs decision</span><div>Founder to choose date</div><div class="muted">Due 26 Feb</div></div>
-</div></div>
-<div class="float note"><h3>Handover note <small>Course session</small></h3><ul class="steps">
-<li class="done"><b>Week 3 invites</b>Sent. Check replies.</li>
-<li><b>Week 2 recording</b>Not yet shared. Share on Monday.</li>
-<li><b>Week 4 mentor</b>Unconfirmed. Follow up on Tuesday.</li></ul></div>
+<section id="samples" class="samples-section"><h2>Work Samples</h2>
+<p class="samples-intro">A peek at how I organise information, keep communication moving and make busywork easier to manage. These are recreated portfolio demonstrations with fictional names and details.</p>
+<div class="sample-grid">
+<article class="sample-card">
+<div class="sample-preview calendar-preview">
+<div class="preview-top"><span>WEEKLY OVERVIEW</span><span class="preview-dot">● ● ●</span></div>
+<div class="calendar-head"><b>Team calendar</b><span>17–21 March</span></div>
+<div class="calendar-days"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span></div>
+<div class="calendar-events"><span>09:00<br><b>Planning</b></span><span>10:30<br><b>Client call</b></span><span>14:00<br><b>Team sync</b></span><span>11:00<br><b>Review</b></span><span>15:00<br><b>Weekly wrap</b></span></div>
+</div>
+<div class="sample-copy"><span class="sample-type">01 · COORDINATION</span><h3>Calendar & Meeting Coordination</h3><p>A sample weekly schedule with meeting blocks, preparation reminders and follow-up actions to help everyone stay aligned.</p><ul><li>Availability and scheduling overview</li><li>Meeting preparation and reminders</li><li>Action-item follow-through</li></ul></div>
+</article>
+<article class="sample-card">
+<div class="sample-preview inbox-preview">
+<div class="preview-top"><span>INBOX WORKFLOW</span><span>✉</span></div>
+<div class="mail-row"><i>01</i><div><b>New enquiry received</b><small>Draft a warm acknowledgement</small></div><em class="mail-tag">DRAFT</em></div>
+<div class="mail-row"><i>02</i><div><b>Meeting confirmation</b><small>Share date, time and joining details</small></div><em class="mail-tag sent">READY</em></div>
+<div class="mail-row"><i>03</i><div><b>Post-meeting follow-up</b><small>Recap decisions and next steps</small></div><em class="mail-tag">REVIEW</em></div>
+<div class="inbox-foot">Clear messages · Timely follow-ups · Human review</div>
+</div>
+<div class="sample-copy"><span class="sample-type">02 · COMMUNICATION</span><h3>Email & Follow-up Support</h3><p>A simple communication workflow for enquiries, confirmations and post-meeting follow-ups.</p><ul><li>Inbox triage and priority labels</li><li>Reply drafts for approval</li><li>Follow-up and response tracking</li></ul></div>
+</article>
+<article class="sample-card">
+<div class="sample-preview research-preview">
+<div class="preview-top"><span>RESEARCH SNAPSHOT</span><span>⌕</span></div>
+<div class="research-title">Provider comparison</div>
+<table class="mini-table"><tr><th>OPTION</th><th>PRICE</th><th>NOTES</th></tr><tr><td>Provider A</td><td>£80</td><td>Flexible</td></tr><tr><td>Provider B</td><td>£65</td><td>Remote</td></tr><tr><td>Provider C</td><td>£95</td><td>Fast setup</td></tr></table>
+<div class="research-foot">Sources checked · Details compared · Summary prepared</div>
+</div>
+<div class="sample-copy"><span class="sample-type">03 · RESEARCH</span><h3>Online Research & Data Organisation</h3><p>A fictional comparison sheet showing how scattered information can become a clear, decision-ready summary.</p><ul><li>Information gathering and source checks</li><li>Spreadsheet organisation</li><li>Key findings and concise summaries</li></ul></div>
+</article>
+<article class="sample-card">
+<div class="sample-preview tracker-preview">
+<div class="preview-top"><span>FOLLOW-UP TRACKER</span><span>↗</span></div>
+<div class="tracker-summary"><b>12</b><small>CONTACTS</small><b>8</b><small>REPLIED</small><b>4</b><small>TO FOLLOW UP</small></div>
+<div class="tracker-line"><span>Alex R.</span><b>Confirmed</b><small>Complete</small></div>
+<div class="tracker-line"><span>Jamie C.</span><b>Awaiting reply</b><small>Thu</small></div>
+<div class="tracker-line"><span>Morgan S.</span><b>Follow-up due</b><small>Fri</small></div>
+</div>
+<div class="sample-copy"><span class="sample-type">04 · TRACKING</span><h3>Lead & Task Tracking</h3><p>A sample tracker for keeping contacts, statuses, next actions and due dates visible in one place.</p><ul><li>Status and priority tracking</li><li>Next-action and deadline fields</li><li>Clear progress visibility</li></ul></div>
+</article>
+<article class="sample-card">
+<div class="sample-preview handover-preview">
+<div class="preview-top"><span>HANDOVER NOTES</span><span>✓</span></div>
+<div class="handover-title">Weekly operations handover</div>
+<div class="handover-item complete"><i>✓</i><span><b>Session invitations</b><small>Sent and confirmed</small></span></div>
+<div class="handover-item"><i>→</i><span><b>Recording access</b><small>Share after final review</small></span></div>
+<div class="handover-item"><i>!</i><span><b>Mentor availability</b><small>Decision needed from lead</small></span></div>
+<div class="handover-note">Next check-in: Monday · Owner: Programme team</div>
+</div>
+<div class="sample-copy"><span class="sample-type">05 · DOCUMENTATION</span><h3>Documentation & Handover Pack</h3><p>A concise handover format that makes open tasks, ownership and next steps easy to pick up.</p><ul><li>Process notes and checklists</li><li>Completed and pending actions</li><li>Owners, dates and dependencies</li></ul></div>
+</article>
+<article class="sample-card">
+<div class="sample-preview qa-preview">
+<div class="preview-top"><span>WEBSITE QA LOG</span><span>⌘</span></div>
+<div class="qa-row"><span class="qa-severity high">HIGH</span><b>Contact form validation</b><small>Re-tested · Passed</small></div>
+<div class="qa-row"><span class="qa-severity medium">MED</span><b>Broken navigation link</b><small>Fixed · Verified</small></div>
+<div class="qa-row"><span class="qa-severity low">LOW</span><b>Mobile spacing issue</b><small>Logged for review</small></div>
+<div class="qa-foot">Issue · Steps to reproduce · Expected result · Retest</div>
+</div>
+<div class="sample-copy"><span class="sample-type">06 · QUALITY CHECKS</span><h3>Website Review & Manual QA</h3><p>A sample issue log demonstrating structured checks and clear communication of findings.</p><ul><li>Forms, links and content checks</li><li>Reproducible issue descriptions</li><li>Retesting and status updates</li></ul></div>
+</article>
+<article class="sample-card">
+<div class="sample-preview content-preview">
+<div class="preview-top"><span>CONTENT PLANNER</span><span>✧</span></div>
+<div class="content-week"><span>MON</span><span>WED</span><span>FRI</span></div>
+<div class="content-post"><b>Helpful tip</b><small>Carousel · Draft caption</small><em>PLANNED</em></div>
+<div class="content-post"><b>Behind the scenes</b><small>Photo · Awaiting approval</small><em>REVIEW</em></div>
+<div class="content-post"><b>Weekly recap</b><small>Short post · Scheduled</small><em class="scheduled">READY</em></div>
+</div>
+<div class="sample-copy"><span class="sample-type">07 · CONTENT SUPPORT</span><h3>Social Media Content Coordination</h3><p>A lightweight content calendar for organising draft posts, approvals and publishing dates.</p><ul><li>Content calendar maintenance</li><li>Caption and asset organisation</li><li>Pre-publishing checks</li></ul></div>
+</article>
+</div>
+<p class="samples-disclaimer">All names, figures, dates and scenarios shown are fictional and created for demonstration purposes. They do not represent client data or confidential work.</p>
 </section>
 
 </main>
