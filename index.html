@@ -141,6 +141,21 @@ button.cert{border:0;background:none;padding:0;font:inherit;font-size:13px;color
 .sample-copy{padding:18px 19px 20px}.sample-type{font-size:9px;font-weight:800;letter-spacing:.13em;color:#43858a}.sample-copy h3{font:500 19px/1.25 Fraunces,serif;margin:7px 0 8px;color:#123d40}.sample-copy p{font-size:13px;color:#557477;line-height:1.55;margin-bottom:10px}.sample-copy ul{margin:0;padding-left:17px;color:#315f63;font-size:11px;line-height:1.8}.samples-disclaimer{margin:22px auto 0;text-align:center;max-width:620px;color:var(--muted);font-size:11px}
 @media(max-width:650px){.sample-grid{grid-template-columns:1fr}.sample-preview{min-height:180px}.sample-card:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.sample-card{transition:none}}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:28px}
+.yr{flex:0 0 100%;scroll-snap-align:start;position:relative;height:570px;overflow:hidden;border-radius:28px;background:radial-gradient(circle at 15% 12%,#fff,transparent 42%),radial-gradient(circle at 92% 30%,#d9d3f7,transparent 50%),radial-gradient(circle at 20% 90%,#fdeff6,transparent 50%),#9fd8da}
+.y2025{background-color:#b5ddee}.y2024{background-color:#c3ccf1}
+.big{position:absolute;top:16px;width:100%;text-align:center;font:400 clamp(130px,30vw,250px)/1 Fraunces,Georgia,serif;color:#fff;text-shadow:0 0 30px #fff,0 0 70px #ffffffaa}
+.yp{position:absolute;width:29%;aspect-ratio:4/5;padding:6px;border-radius:30px;background:#ffffff8c;border:1px solid #fff;box-shadow:0 16px 38px #2f7f8545,0 0 30px #ffffffcc;animation:float 7s ease-in-out infinite}
+.yp img,.yp span{display:block;width:100%;height:100%;object-fit:cover;border-radius:24px}.yp span{display:grid;place-items:center;background:linear-gradient(160deg,#fff,#cdeeee);font-size:13px;color:var(--accent)}
+.yp.a{left:4%;top:215px;rotate:-5deg}.yp.b{right:4%;top:205px;rotate:5deg;animation-delay:-2s}.yp.c{left:35.5%;top:235px;rotate:1deg;animation-delay:-4s}
+.yr i{position:absolute;font-style:normal;color:#fff;text-shadow:0 0 8px #fff,0 0 16px #fff;animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{scale:.35;opacity:.35}50%{scale:1.1;opacity:1}}
+.yr h3{position:absolute;left:18px;right:18px;bottom:18px;margin:0;padding:11px;border-radius:40px;background:#ffffffbb;border:1px solid #fff;text-align:center;font-size:16px}
+.arrows{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:14px;font-size:13px;color:var(--muted)}
+.arrows button{padding:0;width:40px;height:40px;border-radius:50%;border:1px solid #fff;background:#ffffffaa;color:var(--accent);cursor:pointer;font-size:18px}
+@media(max-width:600px){.yr{height:450px}.yp{width:35%}.yp.a{top:150px}.yp.b{top:160px}.yp.c{left:32.5%;top:215px}}
+@media(prefers-reduced-motion:reduce){.yp,.yr i{animation:none}}
+.y2025 .big,.y2024 .big{top:150px}
 </style>
 </head>
 <body>
@@ -164,6 +179,14 @@ button.cert{border:0;background:none;padding:0;font:inherit;font-size:13px;color
 <p class="muted">I use AI as a practical assistant, not a substitute for thinking. I guide the work, question the output, check important details and make decisions using my own judgement.</p>
 </section>
 
+<section id="years"><h2>Through the years</h2>
+<div class="reel" id="reel" tabindex="0" aria-label="Years, swipe sideways">
+<article class="yr y2026"><div class="big" aria-hidden="true">2026</div><div class="yp a"><img src="photos/cafe.jpg" alt="" loading="lazy"></div><div class="yp b"><img src="photos/ferris.jpg" alt="" loading="lazy"></div><div class="yp c"><img src="photos/tv.jpg" alt="" loading="lazy"></div><i aria-hidden="true" style="left:46%;top:40px;font-size:24px;animation-delay:0s">✦</i><i aria-hidden="true" style="left:91%;top:110px;font-size:16px;animation-delay:-1s">✦</i><i aria-hidden="true" style="left:5%;top:250px;font-size:20px;animation-delay:-2s">✦</i><i aria-hidden="true" style="left:70%;top:390px;font-size:26px;animation-delay:-0.5s">✦</i><i aria-hidden="true" style="left:48%;top:150px;font-size:13px;animation-delay:-1.6s">✦</i><i aria-hidden="true" style="left:94%;top:330px;font-size:14px;animation-delay:-2.4s">✦</i><h3><span>2026 · </span>Programme Coordinator, UX Academy</h3></article>
+<article class="yr y2025"><div class="big" aria-hidden="true">2025</div><i aria-hidden="true" style="left:46%;top:40px;font-size:24px;animation-delay:0s">✦</i><i aria-hidden="true" style="left:91%;top:110px;font-size:16px;animation-delay:-1s">✦</i><i aria-hidden="true" style="left:5%;top:250px;font-size:20px;animation-delay:-2s">✦</i><i aria-hidden="true" style="left:70%;top:390px;font-size:26px;animation-delay:-0.5s">✦</i><i aria-hidden="true" style="left:48%;top:150px;font-size:13px;animation-delay:-1.6s">✦</i><i aria-hidden="true" style="left:94%;top:330px;font-size:14px;animation-delay:-2.4s">✦</i><h3><span>2025 · </span>Company Commander · BS Criminology</h3></article>
+<article class="yr y2024"><div class="big" aria-hidden="true">2024</div><i aria-hidden="true" style="left:46%;top:40px;font-size:24px;animation-delay:0s">✦</i><i aria-hidden="true" style="left:91%;top:110px;font-size:16px;animation-delay:-1s">✦</i><i aria-hidden="true" style="left:5%;top:250px;font-size:20px;animation-delay:-2s">✦</i><i aria-hidden="true" style="left:70%;top:390px;font-size:26px;animation-delay:-0.5s">✦</i><i aria-hidden="true" style="left:48%;top:150px;font-size:13px;animation-delay:-1.6s">✦</i><i aria-hidden="true" style="left:94%;top:330px;font-size:14px;animation-delay:-2.4s">✦</i><h3><span>2024 · </span>Vice President, Claiders Organization</h3></article>
+</div>
+<div class="arrows"><button type="button" data-d="-1" aria-label="Newer year">←</button><span>Swipe through the years</span><button type="button" data-d="1" aria-label="Older year">→</button></div>
+</section>
 <section id="experience"><h2>Experience</h2>
 <div class="exp">
 <div><p class="muted">Jul – Nov 2026</p><h3>Programme Coordinator and Growth Support, UX Academy</h3><p>Coordinated instructors, guest speakers, clients and participants for a remote UK team. Kept trackers, sent weekly updates and helped onboard a new coordinator.</p></div>
@@ -280,6 +303,7 @@ const cb=document.getElementById('certbox');
 document.querySelector('.cert').addEventListener('click',()=>{cb.querySelector('img').src=document.querySelector('.cert img').src;cb.showModal();});
 cb.querySelector('.x').addEventListener('click',()=>cb.close());
 cb.addEventListener('click',e=>{if(e.target===cb)cb.close();});
+document.querySelectorAll('.arrows button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById('reel');r.scrollBy({left:b.dataset.d*(r.clientWidth+14),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}));
 </script>
 </body>
 </html>
